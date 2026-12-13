@@ -1,6 +1,6 @@
 <html>
 <head>
-<h1 align="center">Der fantastische Roboterarm - Projektseite</h1> 
+<h1 align="center">Der Roboterarm - Projektseite</h1> 
 </head>
 <h3 align="center"> Ein Projekt von Thilo Conrad und Fiete Oldenettel</h3>
 <h3 align="left">Stormarnschule Ahrensburg <br/> Informatik, Bl <br/> Schuljahr 2026/27, 1. Halbjahr </br> </h3> </div>
@@ -75,7 +75,7 @@ Im void setup muss die PWMfrequenz des Servosteckboards angegeben werde. Diese w
 Noch nicht vollendeter Code: Durch die Bauart des Roboterarms, braucht es aber noch mehr Einschränkungen, damit der Roboterarm sich bei späteren eventuellen selbst gesteuerten Bewegungen nicht selbst zerstört. Fährt man den Roboterarm zum Beispiel voll aus, blockiert der Arm sich beim zurückfahren am Ende. Er kann dort nur weiter zurück, wenn er weit genug runtergefahren ist. Das Gleiche gilt umgekehrt für das nach vorne fahren mit ausgestrecktem Arm. Dort muss sich der eine Servo mit bewegen, damit sich der Arm bewegen kann. Hierfür wurden die Werte, ab denen diese Sonderfälle eintreten zu Teilen bereits gemessen. Die Logik ist bereits Teils in Code umgesetzt oder noch als Kommentar im Code geschrieben.
 
 
-
+Quelle, um die Programmierung mit dem Servosteckboard zu verstehen:
 https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library/blob/master/examples/servo/servo.ino
 
 
