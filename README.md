@@ -79,7 +79,7 @@ Je länger das Projekt dauert, desto komplizierter wird es. Dafür ist eine gute
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
 
-[Der Code](Doppel_joystick__4_Servos_mit_Servoboard (2).ino)
+[Der Code](Doppel_joystick_4_Servos_mit_Servoboard.ino)
 
 
 
