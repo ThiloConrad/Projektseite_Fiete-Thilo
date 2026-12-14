@@ -74,8 +74,10 @@ Quelle, um die Programmierung mit dem Servosteckboard zu verstehen:
 https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library/blob/master/examples/servo/servo.ino
 
 <h4> <a id="Reflexion"> &#10122; &nbsp Reflexion: </a> </h4>
-<li>Arduino IDE</li
+<li>Arduino IDE</li>
+
 Je länger das Projekt dauert, desto komplizierter wird es. Dafür ist eine gute Organisation besonders beim Code erforderlich, um nicht jedesmal aufs neue den Code verstehen zu müssen.
+
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
 
