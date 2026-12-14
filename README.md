@@ -19,24 +19,19 @@
 <ul>
 	<li> <a href="#Arduino"> Arduino & Servosteckboard PCA9685 </a> </li>
 	<li> <a href="#Programm"> Verwendete Programme </a> </li>
-	<li> <a href="#Lernprozess"> Erlenen der benötigten Fähigkeiten </a> </li>
 </ul>
 
 <b>2. Das Projekt</b>	
 
 <ul>
-	<li> <a href="#Idee"> Die Idee </a> </li> 
-	<li> <a href="#Entwicklungsprozess"> Entwicklungsprozess </a> </li>
-	<li> <a href="#Software"> softwaretechnische Umsetzung </a> </li> 
-	<li> <a href="#Hardware"> hardwaretechnische Umsetzung </a> </li>
-	<li> <a href="#Produkt"> Das Endprodukt </a> </li>
+	<li> <a href="#Idee"> Die Idee </a>
+		<li> <a href="#Programmierung"> Die Programmierung </a>
 </ul>
 
 <b>3. Reflexion</b>
 
 <ul>
-	<li> <a href="#Reflexion"> Reflexion und Fazit des Projektes </a> </li>
-	<li> <a href="#Ausblick"> Ausblick auf kommende Veränderungen </a> </li>
+	<li> <a href="#Reflexion"> Reflexion des Projektes </a> </li>
 </ul>
 
 <hr>
@@ -78,5 +73,14 @@ Noch nicht vollendeter Code: Durch die Bauart des Roboterarms, braucht es aber n
 Quelle, um die Programmierung mit dem Servosteckboard zu verstehen:
 https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library/blob/master/examples/servo/servo.ino
 
+<h4> <a id="Reflexion"> &#10122; &nbsp Reflexion: </a> </h4>
+<li>Arduino IDE</li
+Je länger das Projekt dauert, desto komplizierter wird es. Dafür ist eine gute Organisation besonders beim Code erforderlich, um nicht jedesmal aufs neue den Code verstehen zu müssen.
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
+
+
+
+
+
+
