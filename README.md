@@ -8,7 +8,7 @@
 <br>
 <img align="center" width="500" height="800" src="IMG_20261027_101406.jpg">
 
-[Styroporblock mit dem Greifarm greifen YouTube video](https://youtu.be/6EkP8eOIeWM?si=RoYlbdYEQTXX6LPA)
+YouTube: [Styroporblock mit dem Greifarm greifen YouTube video](https://youtu.be/6EkP8eOIeWM?si=RoYlbdYEQTXX6LPA)
 
 <br>
 <hr>
