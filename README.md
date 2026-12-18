@@ -73,7 +73,7 @@ Noch nicht vollendeter Code: Durch die Bauart des Roboterarms, braucht es aber n
 Quelle, um die Programmierung mit dem Servosteckboard zu verstehen:
 https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library/blob/master/examples/servo/servo.ino
 
-<h4> <a id="Reflexion"> &#10122; &nbsp Reflexion </a> <h4> 
+<h4> <a id="Reflexion"> &#10122; &nbsp Reflexion </a> </h4> 
 	Der Roboterarm – unser Projekt entstand, als wir uns noch nicht sicher waren, was für uns in dieser Zeit möglich ist. Jetzt kann man unseren Roboterarm mit Joysticks steuern und so kleine Gegenstände aufheben und an einer anderen Stelle wieder absetzen. Insgesamt sind wir mit unserem Projekt zufrieden. Allerdings mussten wir im Laufe der Zeit auf Sachen wie die 360°-Drehung verzichten, da sich die Servos, wie hier zu sehen, nur um 180° drehen können.
 Am Anfang konnten wir noch unsere Vorkenntnisse aus den letzten Jahren anwenden, aber im Laufe des Projekts haben wir immer mehr neue Programmierkenntnisse erworben.
 Für die Zukunft unseres Projekts haben wir auch schon Ideen gesammelt:
@@ -82,9 +82,6 @@ Für die Zukunft unseres Projekts haben wir auch schon Ideen gesammelt:
 	2.)
 	Den Roboterarm so programmieren, dass er Gegenstände automatisch von Stelle A nach Stelle B transportiert. Bei dieser Funktion bräuchte man niemanden mehr, der den Roboterarm manuell steuert, was für den Anwender natürlich eine große Zeitersparnis bedeuten würde.
 Insgesamt hat uns die Arbeit an unserem Projekt trotz einiger Komplikationen viel Spaß bereitet und wir würden uns freuen, wenn wir auch in Zukunft weiter an unserem Projekt arbeiten und zusätzliche Ideen umsetzen könnten.
-<li>Arduino IDE</li>
-
-
 
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
